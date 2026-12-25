@@ -1,0 +1,60 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:background="?android:attr/colorBackground">
+
+    <!-- Top App Bar -->
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="70dp"
+        android:gravity="center"
+        android:text="Lemonade"
+        android:textSize="22sp"
+        android:textStyle="bold"
+        android:textColor="#000000"
+        android:background="#FDDF49"/>
+
+    <!-- Main Content -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:gravity="center"
+        android:orientation="vertical"
+        android:padding="24dp">
+
+        <!-- Mint Green Rounded Box -->
+        <LinearLayout
+            android:layout_width="280dp"
+            android:layout_height="280dp"
+            android:background="@drawable/lemon_background"
+            android:gravity="center"
+            android:orientation="vertical"
+            android:padding="16dp">
+
+            <ImageView
+                android:id="@+id/lemonImage"
+                android:layout_width="220dp"
+                android:layout_height="220dp"
+                android:clickable="true"
+                android:contentDescription="Lemon tree"
+                android:focusable="true"
+                android:src="@drawable/lemon_tree" />
+
+        </LinearLayout>
+
+        <!-- Instruction Below the Box -->
+        <TextView
+            android:id="@+id/instructionText"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="16dp"
+            android:gravity="center"
+            android:text="Tap the lemon tree to select a lemon"
+            android:background="?android:attr/colorBackground"
+            android:textSize="16sp" />
+
+    </LinearLayout>
+
+</LinearLayout>
